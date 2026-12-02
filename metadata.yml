@@ -43,4 +43,13 @@ learningResourceType:
   - Tutorial
 educationalLevel:
   - University
+educationalUse:
+  - Instruction
+isAccessibleForFree: true
+version: "1.0"
+encoding:
+  - encodingFormat: application/pdf
+    contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.pdf
+  - encodingFormat: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+    contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.docx
 datePublished: '2026-12-02'
