@@ -2,13 +2,13 @@
 set -Eeuo pipefail
 umask 077
 
-SERVER="\${SERVER:-}"
-DURATION="\${DURATION:-30}"
+SERVER="${SERVER:-}"
+DURATION="${DURATION:-30}"
 if [[ -z "$SERVER" ]]; then
   echo "Set SERVER to the authorised iperf3 server address." >&2
   exit 1
 fi
-if [[ "\${I_HAVE_PERMISSION:-}" != "yes" ]]; then
+if [[ "${I_HAVE_PERMISSION:-}" != "yes" ]]; then
   echo "Refusing to run: set I_HAVE_PERMISSION=yes only after the endpoint operator has authorised the tests." >&2
   exit 1
 fi
@@ -18,7 +18,7 @@ for tool in iperf3 ping mtr; do
   command -v "$tool" >/dev/null 2>&1 || { echo "$tool is required; install it using your distribution policy." >&2; exit 1; }
 done
 
-OUT_DIR="\${OUT_DIR:-$HOME/vps-eval-lab}"
+OUT_DIR="${OUT_DIR:-$HOME/vps-eval-lab}"
 mkdir -p "$OUT_DIR"
 STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
 RUN_DIR="$OUT_DIR/network-$STAMP"
@@ -47,4 +47,4 @@ mkdir -m 700 "$RUN_DIR"
   echo "Do not interpret intermediate-hop ICMP loss as end-to-end packet loss without checking the destination."
 } 2>&1 | tee "$RUN_DIR/network-summary.txt"
 
-printf '\\nSaved network results to: %s\\n' "$RUN_DIR"
+printf '\nSaved network results to: %s\n' "$RUN_DIR"
