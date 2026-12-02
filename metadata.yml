@@ -39,12 +39,12 @@ keywords:
   - Cloud Computing
 inLanguage:
   - en
+about:
+  - https://w3id.org/kim/hochschulfaechersystematik/n079
 learningResourceType:
-  - Tutorial
+  - https://purl.org/ontology/modalia#Tutorial
 educationalLevel:
-  - University
-educationalUse:
-  - Instruction
+  - https://w3id.org/kim/educationalLevel/level_A
 isAccessibleForFree: true
 version: "1.0"
 encoding:
