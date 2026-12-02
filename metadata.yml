@@ -1,0 +1,46 @@
+creativeWorkStatus: Published
+name: A Reproducible VPS Evaluation Lab: CPU Scheduling, Storage I/O and Network Throughput
+description: >-
+  An openly licensed, vendor-neutral practical Linux lab for higher-education
+  computing learners and systems administrators. The 90–150 minute activity
+  guides learners through reproducible virtual-machine configuration records,
+  single-thread and multi-thread CPU benchmarking with sysbench, guest-visible
+  CPU steal-time observation, safe file-based storage measurements with fio,
+  and bounded network throughput and latency tests with iperf3, ping and mtr.
+  It includes learning outcomes, authorisation and operational safety
+  instructions, a reproducibility worksheet, reporting guidance and learner
+  reflection questions. It teaches evidence-based interpretation and explicitly
+  distinguishes measured results from hypotheses; it does not rank providers,
+  certify infrastructure or promote a commercial product.
+license:
+  id: https://creativecommons.org/licenses/by/4.0/
+id: >-
+  https://infrastructurefieldnotes.wordpress.com/2026/12/02/reproducible-vps-evaluation-lab-cpu-storage-network/
+creator:
+  - givenName: Saeed
+    familyName: Naderi
+    type: Person
+    affiliation:
+      name: NegarNovin
+      id: https://negarnovin.com/
+      type: Organization
+keywords:
+  - Linux
+  - Virtualisation
+  - Virtual Machines
+  - VPS Benchmarking
+  - CPU Scheduling
+  - CPU Steal Time
+  - Storage I/O
+  - fio
+  - Network Throughput
+  - iperf3
+  - Systems Administration
+  - Cloud Computing
+inLanguage:
+  - en
+learningResourceType:
+  - https://purl.org/ontology/modalia#Tutorial
+educationalLevel:
+  - https://w3id.org/kim/educationalLevel/level_A
+datePublished: '2026-12-02'
