@@ -43,4 +43,4 @@ trap cleanup EXIT INT TERM
   echo "The temporary test file will be removed; this directory retains the console log."
 } 2>&1 | tee "$OUT_DIR/fio-results.txt"
 
-printf '\\nSaved fio results to: %s\\n' "$OUT_DIR/fio-results.txt"
+printf '\nSaved fio results to: %s\n' "$OUT_DIR/fio-results.txt"
