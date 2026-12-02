@@ -1,4 +1,11 @@
 creativeWorkStatus: Published
+'@context':
+  - https://w3id.org/kim/amb/context.jsonld
+  - '@language': en
+id: >-
+  https://infrastructurefieldnotes.wordpress.com/2026/12/02/reproducible-vps-evaluation-lab-cpu-storage-network/
+type:
+  - LearningResource
 name: "A Reproducible VPS Evaluation Lab: CPU Scheduling, Storage I/O and Network Throughput"
 description: >-
   An openly licensed, vendor-neutral practical Linux lab for higher-education
@@ -12,18 +19,21 @@ description: >-
   reflection questions. It teaches evidence-based interpretation and explicitly
   distinguishes measured results from hypotheses; it does not rank providers,
   certify infrastructure or promote a commercial product.
-license:
-  id: https://creativecommons.org/licenses/by/4.0/
-id: >-
-  https://infrastructurefieldnotes.wordpress.com/2026/12/02/reproducible-vps-evaluation-lab-cpu-storage-network/
 creator:
-  - givenName: Saeed
+  - name: Saeed Naderi
+    givenName: Saeed
     familyName: Naderi
     type: Person
     affiliation:
       name: NegarNovin
       id: https://negarnovin.com/
       type: Organization
+about:
+  - id: https://w3id.org/kim/hochschulfaechersystematik/n079
+    type: Concept
+    prefLabel:
+      en: Computer Science
+      de: Informatik
 keywords:
   - Linux
   - Virtualisation
@@ -39,17 +49,55 @@ keywords:
   - Cloud Computing
 inLanguage:
   - en
-about:
-  - https://w3id.org/kim/hochschulfaechersystematik/n079
 learningResourceType:
-  - https://purl.org/ontology/modalia#Tutorial
+  - id: https://w3id.org/kim/hcrt/drill_and_practice
+    type: Concept
+    prefLabel:
+      en: Drill and practice
+      de: Übung
+  - id: https://w3id.org/kim/hcrt/worksheet
+    type: Concept
+    prefLabel:
+      en: Worksheet
+      de: Arbeitsblatt
 educationalLevel:
-  - https://w3id.org/kim/educationalLevel/level_A
+  - id: https://w3id.org/kim/educationalLevel/level_A
+    type: Concept
+    prefLabel:
+      en: University
+      de: Hochschule
+conditionsOfAccess:
+  id: http://w3id.org/kim/conditionsOfAccess/no_login
+  type: Concept
+  prefLabel:
+    en: No login required
+    de: Keine Anmeldung erforderlich
+license:
+  id: https://creativecommons.org/licenses/by/4.0/
 isAccessibleForFree: true
-version: "1.0"
+sourceOrganization:
+  - name: NegarNovin
+    id: https://negarnovin.com/
+    type: Organization
+mainEntityOfPage:
+  - id: https://github.com/engsaeednaderi/negarnovin
+    type: WebContent
+    provider:
+      name: GitHub
+      id: https://github.com/
+      type: Organization
+    dateCreated: '2026-12-02'
+    dateModified: '2026-12-02'
 encoding:
-  - encodingFormat: application/pdf
-    contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.pdf
-  - encodingFormat: application/vnd.openxmlformats-officedocument.wordprocessingml.document
-    contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.docx
+  - contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.pdf
+    contentSize: 106206
+    encodingFormat: application/pdf
+    type: MediaObject
+  - contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.docx
+    contentSize: 46533
+    encodingFormat: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+    type: MediaObject
+dateCreated: '2026-12-01'
 datePublished: '2026-12-02'
+dateModified: '2026-12-02'
+version: "1.0"
