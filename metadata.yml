@@ -87,17 +87,17 @@ mainEntityOfPage:
       id: https://github.com/
       type: Organization
     dateCreated: '2026-12-02'
-    dateModified: '2026-12-02'
+    dateModified: '2026-12-03'
 encoding:
   - contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.pdf
-    contentSize: 106206
+    contentSize: "106206"
     encodingFormat: application/pdf
     type: MediaObject
   - contentUrl: https://infrastructurefieldnotes.wordpress.com/wp-content/uploads/2026/12/negarnovin_vps_evaluation_lab_cc_by_4.0.docx
-    contentSize: 46533
+    contentSize: "46533"
     encodingFormat: application/vnd.openxmlformats-officedocument.wordprocessingml.document
     type: MediaObject
 dateCreated: '2026-12-01'
 datePublished: '2026-12-02'
-dateModified: '2026-12-02'
+dateModified: '2026-12-03'
 version: "1.0"
